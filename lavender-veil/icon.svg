@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" shape-rendering="crispEdges">
+  <!-- Dusty Lavender outer background -->
+  <rect width="128" height="128" fill="#685F74"/>
+  <!-- Wisteria inner frame -->
+  <rect x="5" y="5" width="118" height="118" fill="#CA9CE1"/>
+  <rect x="7" y="7" width="114" height="114" fill="#685F74"/>
+  <!-- Soft Lavender Veil inner surface -->
+  <rect x="12" y="12" width="104" height="104" fill="#F3E0EC"/>
+
+  <!-- Soft horizon veil bands -->
+  <rect x="12" y="76" width="104" height="40" fill="#EAD5E6"/>
+  <rect x="12" y="92" width="104" height="24" fill="#CA9CE1"/>
+  <rect x="12" y="108" width="104" height="8" fill="#9563B5"/>
+
+  <!-- Geometric layered pastel veil clouds -->
+  <rect x="18" y="68" width="48" height="16" fill="#F2BEFC"/>
+  <rect x="28" y="62" width="24" height="6" fill="#FFF9FD"/>
+  <rect x="58" y="72" width="52" height="18" fill="#CA9CE1"/>
+  <rect x="68" y="66" width="28" height="6" fill="#F2BEFC"/>
+  <rect x="22" y="84" width="54" height="14" fill="#FFF9FD"/>
+  <rect x="70" y="86" width="40" height="12" fill="#F2BEFC"/>
+
+  <!-- Tapered Crescent Moon (smooth stepped crescent facing upper-right) -->
+  <!-- Soft Mauve aura behind crescent -->
+  <rect x="38" y="24" width="24" height="4" fill="#F2BEFC"/>
+  <rect x="34" y="28" width="16" height="30" fill="#F2BEFC"/>
+  <!-- Deep Violet Crescent -->
+  <rect x="46" y="22" width="16" height="4" fill="#9563B5"/>
+  <rect x="40" y="26" width="14" height="6" fill="#9563B5"/>
+  <rect x="36" y="32" width="12" height="18" fill="#9563B5"/>
+  <rect x="40" y="50" width="14" height="6" fill="#9563B5"/>
+  <rect x="46" y="56" width="18" height="4" fill="#9563B5"/>
+  <rect x="60" y="24" width="8" height="4" fill="#9563B5"/>
+  <rect x="62" y="54" width="8" height="4" fill="#9563B5"/>
+  <!-- Crescent Wisteria & White highlights -->
+  <rect x="40" y="34" width="4" height="14" fill="#CA9CE1"/>
+  <rect x="46" y="26" width="8" height="4" fill="#FFF9FD"/>
+
+  <!-- Four-point geometric star & sparkles -->
+  <rect x="86" y="26" width="4" height="14" fill="#9563B5"/>
+  <rect x="81" y="31" width="14" height="4" fill="#9563B5"/>
+  <rect x="86" y="31" width="4" height="4" fill="#FFF9FD"/>
+
+  <rect x="96" y="48" width="6" height="6" fill="#CA9CE1"/>
+  <rect x="24" y="26" width="6" height="6" fill="#CA9CE1"/>
+  <rect x="24" y="46" width="4" height="4" fill="#9563B5"/>
+</svg>

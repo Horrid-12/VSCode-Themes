@@ -1,0 +1,43 @@
+{
+  "name": "charcoal-burgundy",
+  "displayName": "Charcoal & Burgundy",
+  "description": "A deep, muted dark theme with coral accents, ochre warmth, and mint highlights.",
+  "version": "1.0.0",
+  "publisher": "horrid12",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "charcoal",
+    "burgundy",
+    "coral",
+    "mint"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Charcoal & Burgundy",
+        "uiTheme": "vs-dark",
+        "path": "./themes/charcoal-burgundy-color-theme.json"
+      }
+    ]
+  },
+  "galleryBanner": {
+    "color": "#292426",
+    "theme": "dark"
+  },
+  "author": {
+    "name": "Horrid-12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Horrid-12/VSCode-Themes.git"
+  },
+  "icon": "icon.png"
+}

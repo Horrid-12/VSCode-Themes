@@ -1,0 +1,42 @@
+{
+  "name": "lavender-veil",
+  "displayName": "Lavender Veil",
+  "description": "A soft, mauve-tinted light theme built around Lavender Veil, Mauve, Wisteria, and Dusty Lavender.",
+  "version": "1.0.0",
+  "publisher": "horrid12",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "lavender",
+    "mauve",
+    "pastel",
+    "light"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Lavender Veil",
+        "uiTheme": "vs",
+        "path": "./themes/lavender-veil-color-theme.json"
+      }
+    ]
+  },
+  "galleryBanner": {
+    "color": "#F3E0EC",
+    "theme": "light"
+  },
+  "author": {
+    "name": "Horrid-12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Horrid-12/VSCode-Themes.git"
+  },
+  "icon": "icon.png"
+}

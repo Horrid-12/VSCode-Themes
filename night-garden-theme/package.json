@@ -1,0 +1,43 @@
+{
+  "name": "night-garden-theme",
+  "displayName": "Night Garden",
+  "description": "A deep plum VS Code theme with mint-green highlights and soft lavender accents.",
+  "version": "1.0.0",
+  "publisher": "horrid12",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "purple",
+    "mint",
+    "lavender",
+    "night garden"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Night Garden",
+        "uiTheme": "vs-dark",
+        "path": "./themes/night-garden-color-theme.json"
+      }
+    ]
+  },
+  "galleryBanner": {
+    "color": "#21102B",
+    "theme": "dark"
+  },
+  "author": {
+    "name": "Horrid-12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Horrid-12/VSCode-Themes.git"
+  },
+  "icon": "icon.png"
+}

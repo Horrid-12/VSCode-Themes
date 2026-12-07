@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" shape-rendering="crispEdges">
+  <!-- Deep Plum outer background -->
+  <rect width="128" height="128" fill="#21102B"/>
+  <!-- Lavender inner frame -->
+  <rect x="5" y="5" width="118" height="118" fill="#BFA2DB"/>
+  <rect x="7" y="7" width="114" height="114" fill="#21102B"/>
+  <!-- Purple inner surface -->
+  <rect x="12" y="12" width="104" height="104" fill="#350F4A"/>
+
+  <!-- Floating ambient sparkles -->
+  <rect x="34" y="20" width="6" height="6" fill="#C8F7E5"/>
+  <rect x="86" y="23" width="6" height="6" fill="#45C491"/>
+  <rect x="22" y="90" width="10" height="10" fill="#BFA2DB"/>
+  <rect x="94" y="88" width="10" height="10" fill="#BFA2DB"/>
+
+  <!-- Stem and leaves -->
+  <rect x="61" y="53" width="6" height="47" fill="#45C491"/>
+  <rect x="47" y="76" width="14" height="6" fill="#45C491"/>
+  <rect x="67" y="68" width="15" height="6" fill="#45C491"/>
+
+  <!-- Outer mint foliage -->
+  <rect x="31" y="43" width="20" height="20" fill="#45C491"/>
+  <rect x="77" y="48" width="20" height="20" fill="#45C491"/>
+
+  <!-- Lower soft mint petals -->
+  <rect x="36" y="35" width="19" height="15" fill="#C8F7E5"/>
+  <rect x="72" y="39" width="19" height="16" fill="#C8F7E5"/>
+
+  <!-- Lavender blossom center -->
+  <rect x="50" y="23" width="27" height="23" fill="#BFA2DB"/>
+
+  <!-- Top soft mint petal -->
+  <rect x="56" y="16" width="15" height="15" fill="#C8F7E5"/>
+</svg>

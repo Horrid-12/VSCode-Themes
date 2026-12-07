@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" shape-rendering="crispEdges">
+  <!-- Deep Charcoal outer background -->
+  <rect width="128" height="128" fill="#211B1D"/>
+  <!-- Mint inner frame -->
+  <rect x="5" y="5" width="118" height="118" fill="#C6D8D3"/>
+  <rect x="7" y="7" width="114" height="114" fill="#211B1D"/>
+  <!-- Charcoal inner surface -->
+  <rect x="12" y="12" width="104" height="104" fill="#3A3335"/>
+  <!-- Burgundy lower architectural band -->
+  <rect x="12" y="82" width="104" height="34" fill="#480A1E"/>
+  <rect x="12" y="80" width="104" height="2" fill="#A34B68"/>
+
+  <!-- Floating embers / mint sparks -->
+  <rect x="24" y="24" width="6" height="6" fill="#C6D8D3"/>
+  <rect x="98" y="24" width="6" height="6" fill="#D6A64A"/>
+  <rect x="22" y="92" width="8" height="8" fill="#F0544F"/>
+  <rect x="98" y="92" width="8" height="8" fill="#C6D8D3"/>
+
+  <!-- Symmetrical Geometric Ember Crystal (centered at x=64) -->
+  <!-- Outer Burgundy shadow outline -->
+  <rect x="58" y="18" width="12" height="8" fill="#480A1E"/>
+  <rect x="48" y="26" width="32" height="12" fill="#480A1E"/>
+  <rect x="38" y="38" width="52" height="26" fill="#480A1E"/>
+  <rect x="44" y="64" width="40" height="14" fill="#480A1E"/>
+  <rect x="52" y="78" width="24" height="12" fill="#480A1E"/>
+  <rect x="58" y="90" width="12" height="8" fill="#480A1E"/>
+
+  <!-- Right half: Rose-Burgundy shadow facets -->
+  <rect x="64" y="20" width="4" height="6" fill="#A34B68"/>
+  <rect x="64" y="26" width="14" height="12" fill="#A34B68"/>
+  <rect x="64" y="38" width="24" height="24" fill="#A34B68"/>
+  <rect x="64" y="62" width="18" height="14" fill="#A34B68"/>
+  <rect x="64" y="76" width="10" height="12" fill="#A34B68"/>
+  <rect x="64" y="88" width="4" height="8" fill="#A34B68"/>
+
+  <!-- Left half: Coral lit facets -->
+  <rect x="60" y="20" width="4" height="6" fill="#F0544F"/>
+  <rect x="50" y="26" width="14" height="12" fill="#F0544F"/>
+  <rect x="40" y="38" width="24" height="24" fill="#F0544F"/>
+  <rect x="46" y="62" width="18" height="14" fill="#F0544F"/>
+  <rect x="54" y="76" width="10" height="12" fill="#F0544F"/>
+  <rect x="60" y="88" width="4" height="8" fill="#F0544F"/>
+
+  <!-- Centered Warm Ochre inner core -->
+  <rect x="58" y="34" width="12" height="8" fill="#D6A64A"/>
+  <rect x="52" y="42" width="24" height="16" fill="#D6A64A"/>
+  <rect x="56" y="58" width="16" height="10" fill="#9C6A07"/>
+  <rect x="58" y="45" width="12" height="10" fill="#E9E3E1"/>
+
+  <!-- Mint specular highlights -->
+  <rect x="60" y="20" width="4" height="6" fill="#C6D8D3"/>
+  <rect x="44" y="40" width="4" height="12" fill="#C6D8D3"/>
+</svg>
